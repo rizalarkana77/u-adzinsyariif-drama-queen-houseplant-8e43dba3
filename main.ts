@@ -1,4 +1,5 @@
 // Drama Queen Houseplant — entry program (Node 22, stdlib only).
+// Gate: one line, 1-140 ASCII chars, not only whitespace.
 // Emits one theatrical houseplant line to $MAKEFUN_OUTPUT_DIR/entry.txt,
 // then checks the competition gate and verifies the file round-trip.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
